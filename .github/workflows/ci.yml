@@ -53,7 +53,7 @@ env:
   # v0.36.0 moves the pegs to ml 0.10.4 and unit 0.3.4.
   # v0.38.0 moves the pegs to ml 0.10.5 and unit 0.3.5.
   # v0.39.0 moves the pegs to ml 0.10.6 and unit 0.3.6.
-  CAJETA_VERSION: v0.39.0
+  CAJETA_VERSION: v0.51.0
 
 jobs:
   build-test:
