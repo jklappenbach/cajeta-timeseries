@@ -19,7 +19,7 @@
 
     "details": {
         "name":               "dev.cajeta.timeseries",
-        "version":            "0.1.6",
+        "version":            "0.1.7",
         "description":        "cajeta-timeseries — classical time series: decomposition, stationarity, correlograms, and the ARIMA family with lookahead-proof evaluation",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -54,7 +54,7 @@
         // so the test binary refuses to link naming `pred`. 0.3.0 takes the
         // predicate owned. 0.3.6 is the release built for cajeta v0.39.0.
         "dev-dependencies": {
-            "dev.cajeta.unit": "0.3.6"
+            "dev.cajeta.unit": "0.3.7"
         },
 
         "repositories": [
